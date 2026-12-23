@@ -2,6 +2,7 @@
 name: skill-portfolio-blacklitterman
 description: Black-Litterman 组合优化 —— 用户问「跑一下 BL 组合」「基于视图的组合权重」「相对沪深300 的主动配置」「动量/反转/换手视图对权重的影响」类问题时触发。以沪深300 指数权重为先验，用动量/反转/换手率三条因子视图更新，输出长权重组合，按「样式② 结构化播报」呈现给用户。
 tags: [quant, portfolio, black-litterman, optimization]
+license: GPL-3.0-only
 ---
 
 # Black-Litterman 组合优化
@@ -252,3 +253,7 @@ pytest tests/ -v
 - 无滚动回测；快照分配器而非研究框架。
 - 反转 / 换手率视图的符号约定为通用截面股票配置，可能需 `--flip_*` 校准。
 - `get_index_weights` 文档示例调用未取 `weight`；实测若缺失 → 回退等权 + WARN。
+
+## 运行与维护
+
+QuantSkills 发布维护者为 abgyjaguo。请保留完整仓库，按照 [运行说明](agents/portable-loader.md) 使用同一套脚本。数据来源、参数和适用假设见 [项目说明](README.md)。数据缺失、样本选择和交易成本会限制结论的适用范围。仅供研究与教育，使用前请核对数据授权与风险，不构成投资建议。

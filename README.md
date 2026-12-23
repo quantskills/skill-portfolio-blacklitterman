@@ -30,3 +30,9 @@ python scripts/portfolio.py --date 20260721         # single-day BL run
 ```
 
 Outputs land in `output/portfolio_YYYYMMDD.csv` + `.md`.
+
+## 发行与维护
+
+本发行包按 [GPL-3.0-only](LICENSE) 分发。第三方依赖和数据仍受各自条款约束。QuantSkills 发布维护者为 [abgyjaguo](https://github.com/abgyjaguo)。
+
+[English](README.en.md) · [Cursor、Claude Code、Codex、Hermes 与 OpenClaw 加载说明](agents/portable-loader.md)
